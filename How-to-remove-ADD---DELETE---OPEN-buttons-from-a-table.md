@@ -16,7 +16,7 @@ There are 2 ways to control the visibility of these buttons:
 
 In the class coupled with your XML extending FocXMLLayout you can type the following:
 
-`	@Override
+`	
 	protected void afterLayoutConstruction() {
 		super.afterLayoutConstruction();
 		
