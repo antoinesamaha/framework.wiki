@@ -3,6 +3,7 @@
 In a Table you sometimes need to display a line number just like excel sheets do. To add this line you simply need to add the following tag under the GuiTable tag.
 
 `	<GuiTable title="Employees" name="DB_TABLE_NAME_TABLE" dataPath="DATAROOT" width="100%" height="99%">
+
 	  <TableColumn name="_LINE_NUMBER" />
 		<TableColumn name="FirstName" caption="FirstName" link="true"/>
 		<TableColumn name="LastName" caption="LastName" link="true"/>
