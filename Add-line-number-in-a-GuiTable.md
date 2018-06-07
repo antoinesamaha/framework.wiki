@@ -15,5 +15,3 @@ Just add this line "<TableColumn name="_LINE_NUMBER" />" under your GuiTable tag
 		<TableColumn name="EndShift" caption="EndShift" />
 	</GuiTable>
 `
-
-![Table with line number column](https://user-images.githubusercontent.com/13471679/41084481-0592d060-6a3d-11e8-8d06-db218b5e1235.png)
